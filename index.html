@@ -11,13 +11,14 @@
 body{background:#fff;color:#111;font-family:"Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:clamp(28px,6vh,60px) 18px 28px}
 .w{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center}
 .kick{font-family:"Courier Prime";font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#777;margin:0 0 18px}
-.ph{width:132px;height:132px;border-radius:50%;overflow:hidden;margin:0 0 18px}
+.ph{width:100%;aspect-ratio:4/5;max-height:52vh;overflow:hidden;margin:0 0 -.32em;position:relative;z-index:0}
 .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:grayscale(1) contrast(1.05)}
-h1{margin:0;font-weight:900;font-size:clamp(54px,17vw,78px);letter-spacing:-.075em;line-height:.82;text-align:center}
+h1{position:relative;z-index:1;margin:0;font-weight:900;font-size:clamp(54px,17vw,78px);letter-spacing:-.075em;line-height:.82;text-align:center}
 h1 b{display:block}
 .sub{margin:14px 0 6px;font-size:16px;color:#444;text-align:center}
+.ab{width:100%;margin:26px 0 0;border-top:1px solid #111;padding-top:16px}.ab p{margin:0 0 10px;font-size:16.5px;line-height:1.45;color:#333}.ab b{color:#111}.ab .label{font-family:"Courier Prime";font-size:12px;text-transform:uppercase;color:#777;margin-bottom:8px}.it2{font-family:"Instrument Serif";font-style:italic;font-size:20px!important;color:#111!important;line-height:1.25!important}
 .it{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-size:19px;color:#111}
-ul{list-style:none;padding:0;margin:28px 0 0;width:100%;display:grid;gap:10px}
+ul{list-style:none;padding:0;margin:20px 0 0;width:100%;display:grid;gap:10px}
 a.l{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;color:#111;border:1px solid #111;border-radius:99px;padding:17px 22px;font-weight:700;font-size:17px;letter-spacing:-.02em;transition:background .25s,color .25s,transform .25s}
 a.l small{font-family:"Courier Prime";font-weight:400;font-size:12px;color:#777;margin-right:10px;letter-spacing:0}
 a.l .ar{font-weight:500}
@@ -26,23 +27,24 @@ a.l:active{transform:scale(.98)}
 @media(hover:hover){a.l:hover{background:#111;color:#fff}a.l.main:hover{background:#fff;color:#111}}
 .foot{margin-top:auto;padding-top:34px;font-family:"Courier Prime";font-size:12px;color:#888;text-align:center}
 @media(prefers-reduced-motion:no-preference){.w>*,li{opacity:0;transform:translateY(14px);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}
-.w>*:nth-child(2){animation-delay:.08s}.w>*:nth-child(3){animation-delay:.16s}.w>*:nth-child(4){animation-delay:.22s}
+.w>*:nth-child(2){animation-delay:.08s}.w>*:nth-child(3){animation-delay:.16s}.w>*:nth-child(4){animation-delay:.22s}.w>*:nth-child(5){animation-delay:.28s}
 li:nth-child(1){animation-delay:.3s}li:nth-child(2){animation-delay:.36s}li:nth-child(3){animation-delay:.42s}li:nth-child(4){animation-delay:.48s}li:nth-child(5){animation-delay:.54s}li:nth-child(6){animation-delay:.6s}li:nth-child(7){animation-delay:.66s}}
 @keyframes up{to{opacity:1;transform:none}}
 </style></head><body>
 <main class="w">
   <p class="kick">Marketing Specialist · Madrid</p>
-  <div class="ph"><img src="img/ph-hero.jpg" alt="Lusi Córdoba"></div>
+  <figure class="ph"><img src="img/ph-hero.jpg" alt="Lusi Córdoba en Venecia"></figure>
   <h1>lusi<b>córdoba</b></h1>
   <p class="sub">Estrategia, campañas, diseño y datos.<br><span class="it">De la idea al resultado.</span></p>
+  <section class="ab">
+    <p class="label">Sobre mí</p>
+    <p>Soy Lusi, <b>Marketing Specialist</b> en Madrid. Vengo de siete años en ventas, después agencia y marca. Miro los datos, propongo la idea, diseño la pieza y <b>la lanzo yo misma</b>.</p>
+    <p class="it2">Y en paralelo llevo LUNÉA STUDIO, mi estudio para pequeños negocios.</p>
+  </section>
   <ul>
-    <li><a class="l main" href="https://cplm8com-lgtm.github.io/portfolio/"><span><small>'01</small>Ver mi portfolio</span><span class="ar">↗</span></a></li>
-    <li><a class="l" href="https://cplm8com-lgtm.github.io/portfolio/#hablemos"><span><small>'02</small>Hablemos</span><span class="ar">↗</span></a></li>
-    <li><a class="l" href="mailto:cplm.8.com@gmail.com"><span><small>'03</small>Escríbeme un email</span><span class="ar">↗</span></a></li>
-    <li><a class="l" href="https://wa.me/34661354924" rel="noopener"><span><small>'04</small>WhatsApp</span><span class="ar">↗</span></a></li>
-    <li><a class="l" href="https://www.linkedin.com/in/luisa-mar%C3%ADa-c%C3%B3rdoba-pozo-687a7a196/" rel="noopener"><span><small>'05</small>LinkedIn</span><span class="ar">↗</span></a></li>
-    <li><a class="l" href="https://cplm8com-lgtm.github.io/portfolio/#lunea"><span><small>'06</small>LUNÉA STUDIO</span><span class="ar">↗</span></a></li>
-    <li><a class="l" href="https://cplm8com-lgtm.github.io/portfolio/Lusi-Cordoba-Portfolio.pdf" target="_blank" rel="noopener"><span><small>'07</small>Portfolio en PDF</span><span class="ar">↓</span></a></li>
+    <li><a class="l main" href="https://cplm8com-lgtm.github.io/portfolio/?from=links"><span><small>'01</small>Ver mi portfolio</span><span class="ar">↗</span></a></li>
+    <li><a class="l" href="https://cplm8com-lgtm.github.io/portfolio/?from=links#hablemos"><span><small>'02</small>Hablemos</span><span class="ar">↗</span></a></li>
+    <li><a class="l" href="https://www.linkedin.com/in/luisa-mar%C3%ADa-c%C3%B3rdoba-pozo-687a7a196/" target="_blank" rel="noopener"><span><small>'03</small>LinkedIn</span><span class="ar">↗</span></a></li>
   </ul>
   <p class="foot">© 2026 lusicórdoba</p>
 </main>
