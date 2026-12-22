@@ -2,61 +2,49 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
-<title>Lusi Córdoba ✦</title>
-<meta name="theme-color" content="#F4F3EF">
+<title>Lusi Córdoba</title>
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&family=Instrument+Serif:ital@0;1&family=Courier+Prime&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+:root{--wine:#741747;--mid:#EFEFED;--ln:#d9d9d5;--soft:#6a6a67}
 *{box-sizing:border-box}html,body{margin:0}
-body{background:#F4F3EF;color:#141414;font-family:"Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased;min-height:100svh;display:flex;justify-content:center;padding:26px 18px calc(30px + env(safe-area-inset-bottom))}
-.w{width:100%;max-width:420px;display:flex;flex-direction:column;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:99px;padding:8px 14px;font-size:13px;font-weight:500;box-shadow:0 1px 0 rgba(0,0,0,.04)}
-.pill i{width:7px;height:7px;border-radius:50%;background:#141414;animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.25}}
-.card{position:relative;width:100%;margin:8px 0 0;background:#fff;border-radius:30px;padding:10px 10px 18px;box-shadow:0 18px 40px -22px rgba(0,0,0,.28)}
-.card .ph{border-radius:22px;overflow:hidden;aspect-ratio:1/1}
-.card .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 24%;filter:grayscale(1) contrast(1.04);display:block}
-.card .cap{display:flex;justify-content:space-between;align-items:center;padding:14px 8px 0}
-.card .nm{font-weight:800;font-size:24px;letter-spacing:-.05em}
-.card .nm span{font-weight:500}
-.card .tag{font-family:"Courier Prime";font-size:12px;color:#777;text-transform:uppercase}
-.star{position:absolute;top:-14px;right:22px;font-size:30px;line-height:1;animation:spin 9s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.hi{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-size:44px;letter-spacing:-.02em;line-height:1;margin:30px 0 10px;text-align:center}
-.ab{margin:0;text-align:center;font-size:16.5px;line-height:1.5;color:#3a3a3a;max-width:34ch}
-.ab b{color:#141414;font-weight:600}
-.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:16px 0 0}
-.chips span{border:1px solid #141414;border-radius:99px;padding:6px 12px;font-size:13px;font-weight:500}
-.likes{display:flex;justify-content:center;gap:18px;margin:26px 0 4px}
-.likes figure{margin:0;text-align:center}
-.likes img{width:74px;height:74px;border-radius:50%;object-fit:cover;filter:grayscale(1);display:block;border:3px solid #fff;box-shadow:0 8px 18px -10px rgba(0,0,0,.4)}
-.likes figcaption{font-family:"Instrument Serif";font-style:italic;font-size:17px;margin-top:6px}
-.lk{width:100%;display:grid;gap:10px;margin:26px 0 0;padding:0;list-style:none}
-a.l{display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:#141414;background:#fff;border-radius:20px;padding:18px 20px;font-weight:600;font-size:17px;letter-spacing:-.02em;transition:transform .2s,background .2s,color .2s}
-a.l .e{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#F4F3EF;font-size:15px;transition:background .2s}
-a.l.main{background:#141414;color:#fff}a.l.main .e{background:#2a2a2a}
+body{background:#fff;color:#111;font:17px/1.5 "Inter Tight",system-ui,sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;min-height:100svh;display:flex;justify-content:center;padding:14px 14px calc(26px + env(safe-area-inset-bottom));overflow-x:clip}
+.w{width:100%;max-width:440px;display:flex;flex-direction:column}
+.card{position:relative;background:var(--mid);border-radius:26px;overflow:hidden;aspect-ratio:4/4.6}
+.card img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:grayscale(1) contrast(1.04)}
+.card::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.35))}
+.card .nm{position:absolute;z-index:2;left:16px;right:16px;bottom:10px;margin:0;font-weight:500;font-size:clamp(58px,17vw,78px);line-height:.82;letter-spacing:-.075em;color:#fff}
+.flor{position:absolute;z-index:3;right:-34px;top:-34px;width:150px;height:150px;animation:gira 26s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.hi{margin:26px 4px 0}
+.hi b{display:block;font-weight:500;font-size:clamp(34px,9vw,44px);line-height:1;letter-spacing:-.055em}
+.hi p{margin:14px 0 0;font-size:17.5px;line-height:1.42;color:#222;max-width:36ch}
+.hi p .w2{color:var(--wine)}
+ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}
+a.l{display:flex;align-items:center;justify-content:space-between;min-height:60px;padding:0 24px;border:1.5px solid #111;border-radius:99px;text-decoration:none;color:#111;font-weight:500;font-size:18px;letter-spacing:-.03em;transition:background .25s,color .25s,border-color .25s,transform .2s}
+a.l.main{background:#111;color:#fff}
 a.l:active{transform:scale(.97)}
-@media(hover:hover){a.l:hover{transform:translateY(-2px)}}
-a.l span small{display:block;font-weight:400;font-size:13px;color:#888;letter-spacing:0;margin-top:2px}
-a.l.main span small{color:#aaa}
-.foot{margin-top:28px;font-family:"Instrument Serif";font-style:italic;font-size:17px;color:#777}
-@media(prefers-reduced-motion:no-preference){.w>*{opacity:0;transform:translateY(14px);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}
-.w>*:nth-child(2){animation-delay:.08s}.w>*:nth-child(3){animation-delay:.16s}.w>*:nth-child(4){animation-delay:.22s}.w>*:nth-child(5){animation-delay:.28s}.w>*:nth-child(6){animation-delay:.34s}.w>*:nth-child(7){animation-delay:.4s}.w>*:nth-child(8){animation-delay:.46s}}
-@media(prefers-reduced-motion:reduce){.star,.pill i{animation:none}}
+@media(hover:hover){a.l:hover{background:var(--wine);border-color:var(--wine);color:#fff}}
+a.l.main:active,a.l:active{background:var(--wine);border-color:var(--wine);color:#fff}
+.foot{margin:26px 4px 0;font-size:14px;color:var(--soft)}
+.foot b{font-weight:500;color:var(--wine)}
+@media(prefers-reduced-motion:no-preference){.w>*{opacity:0;transform:translateY(14px);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}.w>*:nth-child(2){animation-delay:.1s}.w>*:nth-child(3){animation-delay:.2s}.w>*:nth-child(4){animation-delay:.3s}}
+@media(prefers-reduced-motion:reduce){.flor{animation:none}}
 @keyframes up{to{opacity:1;transform:none}}
 </style></head><body>
 <main class="w">
   <div class="card">
-    <div class="ph"><img src="img/ph-hero.jpg" alt="Lusi sonriendo en Venecia"></div>
-    <div class="cap"><span class="nm">lusi <span>córdoba</span></span><span class="tag">Madrid</span></div>
+    <img class="ph" src="img/ph-hero.jpg" alt="Lusi sonriendo en Venecia">
+    <img class="flor" src="img/flor.webp" alt="">
+    <h1 class="nm">lusi córdoba</h1>
   </div>
-  <h1 class="hi">hola, soy Lusi</h1>
-  <p class="ab">Soy <b>Marketing Specialist</b> y me encanta convertir datos en ideas, y las ideas en campañas que venden. Y en paralelo cuido <b>LUNÉA STUDIO</b>, mi estudio para pequeños negocios.</p>
-  <div class="chips"><span>Estrategia</span><span>Email y CRM</span><span>Paid media</span><span>Redes</span><span>Diseño</span></div>
-  <ul class="lk">
-    <li><a class="l main" href="https://cplm8com-lgtm.github.io/portfolio/?from=links"><span>Ver mi portfolio<small>Casos, campañas y resultados</small></span><span class="e">↗</span></a></li>
-    <li><a class="l" href="https://cplm8com-lgtm.github.io/portfolio/?from=links#hablemos"><span>Hablemos<small>Una oferta, un proyecto o una idea</small></span><span class="e">✉</span></a></li>
-    <li><a class="l" href="https://www.linkedin.com/in/luisa-mar%C3%ADa-c%C3%B3rdoba-pozo-687a7a196/" target="_blank" rel="noopener"><span>LinkedIn<small>Mi experiencia</small></span><span class="e">in</span></a></li>
+  <div class="hi"><b>Hola, soy Lusi.</b><p>Soy <span class="w2">Marketing Specialist</span> en Madrid y me encanta convertir datos en ideas, y las ideas en campañas que venden. En paralelo cuido <span class="w2">LUNÉA STUDIO</span>, mi estudio para pequeños negocios.</p></div>
+  <ul>
+    <li><a class="l main" href="https://cplm8com-lgtm.github.io/portfolio/?from=links"><span>Ver mi portfolio</span><span>↗</span></a></li>
+    <li><a class="l" href="https://cplm8com-lgtm.github.io/portfolio/?from=links#hablemos"><span>¿Hablamos?</span><span>↗</span></a></li>
+    <li><a class="l" href="https://www.linkedin.com/in/luisa-mar%C3%ADa-c%C3%B3rdoba-pozo-687a7a196/" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a></li>
   </ul>
+  <p class="foot">Madrid · remoto o híbrido</p>
 </main>
 </body></html>
